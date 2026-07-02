@@ -1,0 +1,348 @@
+/* ==========================
+   GOOGLE FONT & RESET
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: rgb(248, 248, 248);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header {
+    background: rgb(82, 64, 64);
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 10%;
+}
+
+.logo h1 {
+    font-size: 28px;
+}
+
+#theme-btn {
+    width: 45px;
+    height: 45px;
+
+    border: none;
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    background: white;
+    color: #1e3a8a;
+
+    transition: .3s;
+}
+
+#theme-btn:hover {
+    transform: scale(1.1);
+}
+
+/* ==========================
+   MAIN
+========================== */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 40px auto;
+}
+
+/* ==========================
+   TITLE
+========================== */
+
+.dashboard-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.dashboard-title h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.dashboard-title p {
+    color: #666;
+}
+
+/* ==========================
+   FORM SECTION
+========================== */
+
+.salary-section,
+.expense-section {
+    background: rgb(233, 219, 219);
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    margin-bottom: 30px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.salary-section h2,
+.expense-section h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+input {
+    flex: 1;
+    padding: 14px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 25px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    background: #2563eb;
+    color: white;
+
+    font-size: 16px;
+
+    transition: .3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* ==========================
+   ERROR MESSAGE
+========================== */
+
+#error-message {
+    color: red;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* ==========================
+   SUMMARY CARDS
+========================== */
+
+.summary {
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 25px;
+
+    margin-bottom: 40px;
+}
+
+.card {
+    background: rgb(233, 219, 219);
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+
+    color: #2563eb;
+}
+
+/* ==========================
+   TABLE
+========================== */
+
+.expense-list {
+    background: rgb(237, 216, 216);
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+
+    margin-bottom: 40px;
+}
+
+.expense-list h2 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background: #2563eb;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* ==========================
+   CHART
+========================== */
+
+.chart-section {
+    background: rgb(237, 216, 216);
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.chart-section canvas {
+    max-width: 450px;
+    margin: auto;
+}
+
+/* ==========================
+   REPORT BUTTON
+========================== */
+
+.report {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer {
+    background: #1e3a8a;
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+/* ==========================
+   DARK MODE
+========================== */
+
+body.dark {
+    background: #121212;
+    color: white;
+}
+
+body.dark .salary-section,
+body.dark .expense-section,
+body.dark .card,
+body.dark .expense-list,
+body.dark .chart-section {
+    background: #1f1f1f;
+}
+
+body.dark input {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+body.dark table tr:nth-child(even) {
+    background: #2b2b2b;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 900px) {
+
+    .summary {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .dashboard-title h2 {
+        font-size: 28px;
+    }
+
+    .logo h1 {
+        font-size: 22px;
+    }
+
+}

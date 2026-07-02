@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Page Settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website Title -->
+    <title>Cash Flow Dashboard</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome (Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===========================
+         HEADER
+    ============================ -->
+    <header>
+
+        <div class="logo">
+            <h1>Cash Flow Dashboard</h1>
+        </div>
+
+        <button id="theme-btn">
+            <i id="theme-icon" class="fa-solid fa-moon"></i>
+        </button>
+
+    </header>
+
+
+    <!-- ===========================
+         MAIN CONTENT
+    ============================ -->
+    <main>
+
+        <!-- Dashboard Title -->
+        <section class="dashboard-title">
+
+            <h2>Manage Your Personal Finance</h2>
+
+            <p>
+                Track your salary, monitor expenses,
+                and stay within your budget.
+            </p>
+
+        </section>
+
+
+        <!-- Salary Form -->
+        <section class="salary-section">
+
+            <h2>Total Salary</h2>
+
+            <form id="salary-form">
+
+                <input
+                    type="number"
+                    id="salary"
+                    placeholder="Enter your salary"
+                >
+
+                <button type="submit">
+                    Save Salary
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Expense Form -->
+        <section class="expense-section">
+
+            <h2>Add Expense</h2>
+
+            <form id="expense-form">
+
+                <input
+                    type="text"
+                    id="expense-name"
+                    placeholder="Expense Name"
+                >
+
+                <input
+                    type="number"
+                    id="expense-amount"
+                    placeholder="Expense Amount"
+                >
+
+                <button type="submit">
+                    Add Expense
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Error Message -->
+        <div id="error-message"></div>
+
+
+        <!-- Summary Cards (single source of truth — duplicate section removed) -->
+        <section class="summary">
+
+            <div class="card">
+                <h3>Total Salary</h3>
+                <p id="salary-display">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p id="expense-display">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Remaining Balance</h3>
+                <p id="balance-display">₹0</p>
+            </div>
+
+        </section>
+
+
+        <!-- Expense Table -->
+        <section class="expense-list">
+
+            <h2>Expense History</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Expense</th>
+                        <th>Amount</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="expense-table-body">
+                    <!-- JavaScript will create rows here -->
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Chart -->
+        <section class="chart-section">
+
+            <h2>Expense Overview</h2>
+
+            <canvas id="expense-chart"></canvas>
+
+        </section>
+
+
+        <!-- Download Report -->
+        <section class="report">
+
+            <button id="download-report">
+                Download PDF Report
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- ===========================
+         FOOTER
+    ============================ -->
+    <footer>
+
+        <p>
+            © 2026 Cash Flow Dashboard | Built using HTML, CSS & JavaScript
+        </p>
+
+    </footer>
+
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
